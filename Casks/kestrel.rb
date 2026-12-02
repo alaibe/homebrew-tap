@@ -1,10 +1,10 @@
 cask "kestrel" do
-  version "1.2.28"
-  sha256 "994001a67efdf2fea39c46e44281188cf1dccd104ab797e6506695aa62ce2620"
+  version "1.2.29"
+  sha256 "da118705e465b60ab3d994c0839cde980737cb744ac567cbf93a8556767232ba"
 
   url "https://github.com/alaibe/kestrel-releases/releases/download/v#{version}/Kestrel-#{version}.dmg"
   name "Kestrel"
-  desc "Keyboard-first email client for Gmail and IMAP accounts"
+  desc "Keyboard-first email client for Gmail, Outlook and IMAP accounts"
   homepage "https://kestrel.laibe.cc/"
 
   livecheck do
