@@ -1,6 +1,6 @@
 cask "ntfy-desktop" do
-  version "0.1.2"
-  sha256 "2e2e1cf769fbbb7dba4e0c84cde297785c177ff5df5e16c4772a49db15cbefca"
+  version "0.1.3"
+  sha256 "a73442d38bda99183f0ebcf079213ae2e2cc4946942d3285ef8f36e7a373fbfc"
 
   url "https://github.com/alaibe/ntfy-desktop/releases/download/v#{version}/ntfy-desktop-#{version}.dmg"
   name "ntfy desktop"
