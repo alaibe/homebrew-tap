@@ -1,6 +1,6 @@
 cask "grenier" do
-  version "0.1.15"
-  sha256 "5f83e70372eb7545c1821fd8d9e45bbb7e84e97063258d037a2159d0fe0189f5"
+  version "0.1.16"
+  sha256 "93fe8a0e163c2fe1d33819733de5eda39380462014bca430ff804cefe6f4d4d1"
 
   url "https://github.com/alaibe/grenier/releases/download/v#{version}/Grenier-#{version}.dmg"
   name "Grenier"
