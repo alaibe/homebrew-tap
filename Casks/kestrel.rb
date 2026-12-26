@@ -1,6 +1,6 @@
 cask "kestrel" do
-  version "1.2.32"
-  sha256 "b74fbea818ebaeb5da8f87693badeb6d0efe6627d43cab1ada0bbf99cd36319b"
+  version "1.2.33"
+  sha256 "7aa58965641a219063354bd56dac0a00284e43a0712cda88a351ffb6abbe7690"
 
   url "https://github.com/alaibe/kestrel-releases/releases/download/v#{version}/Kestrel-#{version}.dmg"
   name "Kestrel"
