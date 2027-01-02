@@ -1,6 +1,6 @@
 cask "statim" do
-  version "0.7.26"
-  sha256 "8b25ffaabb2df4e859e50252a6eb37ae49ebd3f6db9348194f012501ab277672"
+  version "0.7.27"
+  sha256 "d6ffcec13f2fcf4bf75262d7177981c29a14efa3e67e5e5c2884bba283afa868"
 
   url "https://github.com/alaibe/statim/releases/download/v#{version}/Statim-#{version}.dmg"
   name "Statim"
